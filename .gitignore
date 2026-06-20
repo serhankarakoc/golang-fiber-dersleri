@@ -1,0 +1,41 @@
+# Go derleme çıktıları
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test
+*.test
+*.out
+coverage.html
+coverage.out
+
+# Ortam ve gizliler — ASLA commit etme
+.env
+.env.*
+!.env.example
+
+# IDE / AI araçları — GitHub'a gönderilmez
+.idea/
+.vscode/
+.cursor/
+.cursorrules
+.cursorignore
+.github/copilot-instructions.md
+**/__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Air (hot reload)
+tmp/
+
+# Alıştırmalar (kişisel notlar — opsiyonel)
+alistirmalar/
