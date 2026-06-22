@@ -10,7 +10,6 @@
 | **474 ders içeriği** | [egitim/README.md](egitim/README.md) |
 | İlk ders | [Ders 0.1](egitim/bolum-00/01-programlama-nedir.md) |
 | Şablonlar | [sablonlar/](sablonlar/) |
-| İlk kod | [alistirmalar/hello/hello.go](alistirmalar/hello/hello.go) |
 
 ## Kurulum
 
