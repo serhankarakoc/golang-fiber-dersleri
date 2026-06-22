@@ -19,7 +19,7 @@
 
 **Teknoloji yığını:** Go 1.26.4 · Fiber v3 · PostgreSQL · Redis · Docker · Git
 
-> **Ders içerikleri (474 ders — tamamlandı):** [egitim/README.md](egitim/README.md) → [Bölüm 0'dan başla](egitim/bolum-00/01-programlama-nedir.md)
+> **Ders içerikleri (474 ders):** [egitim/README.md](egitim/README.md) → [Bölüm 0'dan başla](egitim/bolum-00/01-programlama-nedir.md)
 
 ---
 
